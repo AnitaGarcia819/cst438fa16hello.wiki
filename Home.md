@@ -23,23 +23,20 @@ What is my favorite color?
 
 ## rest/testanswer
 ```
-Anitas-MacBook-Pro-2:~ anitagarcia$ curl -v -s http://localhost:8080/rest/testanswer?question=Roses are&answer=red
-[1] 4803
-Anitas-MacBook-Pro-2:~ anitagarcia$ *   Trying ::1...
+Anitas-MacBook-Pro-2:~ anitagarcia$ curl -v -s http://localhost:8080/rest/testanswer?question=Roses+are\&answer=red
+*   Trying ::1...
 * Connected to localhost (::1) port 8080 (#0)
-> GET /rest/testanswer?question=Roses HTTP/1.1
+> GET /rest/testanswer?question=Roses+are&answer=red HTTP/1.1
 > Host: localhost:8080
 > User-Agent: curl/7.43.0
 > Accept: */*
 > 
 < HTTP/1.1 200 OK
-< Date: Tue, 13 Sep 2016 05:38:21 GMT
+< Date: Tue, 13 Sep 2016 05:40:29 GMT
 < Content-Type: text/plain
-< Content-Length: 26
+< Content-Length: 39
 < Server: Jetty(9.3.11.v20160721)
 < 
 * Connection #0 to host localhost left intact
-You need to type an answer* Rebuilt URL to: are/
-* Could not resolve host: are
-* Closing connection 1
+Yes, 'red' is the answer to 'Roses are'
 ```
